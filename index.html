@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Bootstrap</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    
+    <body>
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-sm navbar bg-dark navbar-dark justify-content-center">
+                <a href="bootstrap.html"><img class="navbar-brand" src="IMAGES/logo_midnight-fusic.jpg" alt=""></a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#my-nav">
+                    <span class="navbar-toggler-icon">
+                    </span>
+                </button>
+                <div class="collapse navbar-collapse" id="my-nav">
+                    <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                        
+                        
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Music</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="https://www.youtube.com/">Youtube</a></li>
+                            <li><a class="dropdown-item" href="https://open.spotify.com/">Spotify</a></li>
+                            <li><a class="dropdown-item" href="https://www.instagram.com/">Instagram</a></li>
+                        </ul>
+                    </li>
+                        
+                        
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <!-- Carousel -->
+        <div id="herobanner" class="carousel slide" data-bs-ride="carousel">
+
+            <!--dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#herobanner" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#herobanner" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#herobanner" data-bs-slide-to="2"></button>
+            </div>
+
+             <!-- slideshow-->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                <img class="d-block w-100" src="./IMAGES/caramel-cream_03.png" alt="caramel04">
+                </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="./IMAGES/caramel-cream_04.png" alt="caramel05">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="./IMAGES/caramel-cream_05.png" alt="caramel06">
+            </div>
+            </div>
+
+            <!-- Left and right-->
+            <button class="carousel-control-prev" type="button" data-bs-target="#herobanner" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#herobanner" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+            
+            
+            <div class="row bg-yellow">
+                <div class="col-12">
+                    <img src="IMAGES/midnight_fusic_profile-02.png" alt="MIDNIGHT.LOGO">
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 bg-midnightfusic pad-midfusic text-white">
+                    <h1 class=".playfair">ABOUT US</h1>
+                    <div>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. </p>
+                    <hr>
+                    <p>It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
+                    </p>
+                    </div>
+                
+                </div>
+                <div class="col-md-6">
+                    <img class="img-time-machine img-50 pad-timemachine" src="IMAGES/time-machine.jpg" alt="">
+                    <p class="italic-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. <br> Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. </p>
+                </div>
+            </div>
+            
+            <div>
+            <div class="row">
+                <div class="col-12 sectiontitle">
+                    <h2 class="text-center">Members</h2>
+                </div>
+                </div>
+                
+                <div class="row">
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card">
+                            <img class="card-img-top" src="./IMAGES/member-01.jpg" alt="member01">
+                                <div class="card-body">
+                                    <h4 class="card-title">Alauu</h4>
+                                    <p class="card-text">Alauu is a sigma boy from Midnight Fusic</p>
+                                    <button class=" btn btn-primary" type="button"  data-bs-toggle="modal" data-bs-target="#myModal01">More info</button>
+                                </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                         <div class="card">
+                            <img class="card-img-top" src="./IMAGES/member-02.jpg" alt="member02">
+                                <div class="card-body">
+                                    <h4 class="card-title">Akaw</h4>
+                                    <p class="card-text">Akaw is a sigma boy from Midnight Fusic</p>
+                                    <button class=" btn btn-primary" type="button"  data-bs-toggle="modal" data-bs-target="#myModal02">More info</button>
+                                </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                         <div class="card">
+                            <img class="card-img-top" src="./IMAGES/member-03.jpg" alt="member03">
+                                <div class="card-body">
+                                    <h4 class="card-title">Mutu</h4>
+                                    <p class="card-text">Mutu is a sigma boy from Midnight Fusic</p>
+                                    <button class=" btn btn-primary" type="button"  data-bs-toggle="modal" data-bs-target="#myModal03">More info</button>
+                                </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                         <div class="card">
+                            <img class="card-img-top" src="./IMAGES//member-04.jpg" alt="member04">
+                                <div class="card-body">
+                                    <h4 class="card-title">Rolex</h4>
+                                    <p class="card-text">Rolex is a sigma boy from Midnight Fusic</p>
+                                    <button class=" btn btn-primary" type="button"  data-bs-toggle="modal" data-bs-target="#myModal04">More info</button>
+                                </div>
+                        </div>
+
+                        <!-- The Modal -->
+                        <div class="modal" id="myModal01">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <h4 class="modal-title">Ali</h4>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <img class="img-fluid" src="./IMAGES/member-01.jpg" alt="m01">
+                                        Ali is a sigma boy</div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                         
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="modal" id="myModal02">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <h4 class="modal-title">Akaw</h4>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <img class="img-fluid" src="./IMAGES/member-02.jpg" alt="m01">
+                                        Akaw is a sigma boy</div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                         
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="modal" id="myModal03">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <h4 class="modal-title">Mutu</h4>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <img class="img-fluid" src="./IMAGES/member-03.jpg" alt="m01">
+                                        Mutu is a sigma boy</div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                         
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="modal" id="myModal04">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <h4 class="modal-title">Rolex</h4>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <img class="img-fluid" src="./IMAGES/member-04.jpg" alt="m01">
+                                        Rolex is a sigma boy</div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                         
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+             <div class="row">
+                <div class="col-12 sectiontitle">
+                     <h2 class="text-center">FAQ</h2>
+                    <div class="faq-section " data-bs-toggle="collapse" data-bs-target="#faq01">
+                        <h6 class="h-faq">Where can i find record show?</h6> 
+                        <span><i class="bi bi-chevron-down"></i></span>
+                    </div>
+                    <div id="faq01" class="collapse">
+                        You could find our records at any Vinyi Store located at Pj such as Vinnyi
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-12 sectiontitle">
+                    <h2 class="text-center">Contact</h2>
+                </div>
+                
+                
+                <div class="row contact">
+                    <div class="col">
+                        <form class="contact-form">
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="Fname" placeholder="First Name" name="Fname" />
+                                    <label for="name">First Name</label>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-6">
+                                    <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="Lname" placeholder="Last Name" name="Lname" />
+                                    <label for="name">Last Name</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <label  class="form-label" for="email">Email:</label>
+                            <input class="form-control" type="text" name="email" id="email" placeholder="Enter Your email"/>
+                            
+                            <label  class="form-label" for="email">Name:</label>
+                            <input class="form-control" type="text" name="email" id="nickname" placeholder="Enter Your name"/>
+                            
+                            <label  class="form-label" for="email">Password:</label>
+                            <input class="form-control" type="password" name="email" id="password" placeholder="Enter Your password"/>
+                            
+                            <label  class="form-label" for="gender">Gender:</label>
+                            
+                            <div class="form-check">
+                                <input type="radio" class="form-check-input" id="female" name="optradio" value="female" checked/>
+                                <label class="form-check-label" for="Female">Female</label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input type="radio" class="form-check-input" id="male" name="optradio" value="male" checked/>
+                                <label class="form-check-label" for="Male">Male</label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input type="radio" class="form-check-input" disabled />Others
+                                <label class="form-check-label"></label>
+                            </div>
+                            
+                            <label  class="form-label" for="platform">Which platform you listen to our music:</label>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="spotify" name="optcheck" value="platform"/>
+                                <label class="form-check-label">Spotify</label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="applemusic" name="optcheck" value="platform" />
+                                <label class="form-check-label">Apple Music</label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="youtube" name="optcheck" value="platform"/>
+                                <label class="form-check-label">Youtube</label>
+                            </div>
+                            
+                            <label  class="form-label" for="country">Country:</label>
+                            
+                            <select class="form-select">
+                                <option value="malaysia">Malaysia</option>
+                                <option value="thailand">Thailand</option>
+                                <option value="singapore">Singapore</option>
+                                <option value="vietnam">Vietnam</option>
+                                <option value="indonesia">Indonesia</option>
+                            </select>
+                            
+                            <label  class="form-label" for="message">Your Message</label>
+                            
+                            <textarea class="form-control" rows="4" id="comment" name="text"></textarea>
+                            
+                            <button type="submit" class="btn btn-outline-success">Submit</button>
+                        </form>
+                    </div>
+                </div>
+                
+                </div>
+            <div class="row footer">
+            <div class="col-12 text-center">
+                <p>COPYRIGHT 2026</p>
+            </div>
+            </div>
+        </div>
+    </body>
+</html>
